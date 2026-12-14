@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sarvatarshan Sankar 👋
+# Hello, I'm Sarvatarshan Sankar 👋
 
 ### Building thoughtful software at the intersection of AI, language, and developer tools.
 
